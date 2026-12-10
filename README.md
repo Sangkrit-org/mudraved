@@ -2,7 +2,7 @@
 
 **कौड़ी से बिटकॉइन तक : मुद्रा का इतिहास, भरोसे का गणित और क्रिप्टो-मुद्रा की प्रोग्रामिङ्ग**
 
-यह किण्डल पुस्तक *मुद्रावेद* का साथी कोड-सङ्ग्रह है। पुस्तक "ॐ सांकृतम्" ई-पाठ्य पुस्तक श्रृंखला की चौथी कड़ी है; लेखक राजेन्द्र कुमार पाण्डेय, प्रकाशक सांकृत ([sangkrit.org](https://sangkrit.org))।
+यह किण्डल पुस्तक *मुद्रावेद* का साथी कोड-सङ्ग्रह है। पुस्तक "ॐ सांकृतम्" ई-पाठ्य पुस्तक श्रृंखला की पाँचवीं कड़ी है; लेखक राजेन्द्र कुमार पाण्डेय, प्रकाशक सांकृत ([sangkrit.org](https://sangkrit.org))।
 
 Companion code for the Hindi Kindle book *Mudraved: From Cowrie to Bitcoin*, part of the "Om Sangkritam" series by Rajendra Kumar Pandey ([sangkrit.org](https://sangkrit.org)).
 
