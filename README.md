@@ -41,6 +41,12 @@ python ch19.py
 | [अध्याय 22 : धोखाधड़ी से बचाव](hindi/ch22) | [खोलें](https://colab.research.google.com/github/Sangkrit-org/mudraved/blob/main/hindi/ch22/ch22.ipynb) |
 | [अध्याय 23 : भारत में क़ानून, कर और डिजिटल रुपया](hindi/ch23) | [खोलें](https://colab.research.google.com/github/Sangkrit-org/mudraved/blob/main/hindi/ch23/ch23.ipynb) |
 
+## एआई शिक्षा प्रणाली ॐ · Part of Om
+
+यह भण्डार एआई शिक्षा प्रणाली "ॐ सांकृतम्" का भाग है। ग्यारह पुस्तकों की पूरी श्रृंखला का केन्द्र एआई शिक्षक ॐ है : [Sangkrit-org/om](https://github.com/Sangkrit-org/om)। मुद्रावेद का संचालक सूत्र है : **भरोसे का गणित**।
+
+This repository is part of the AI education system "Om Sangkritam"; the hub of the whole eleven-book series is the AI teacher Om: [Sangkrit-org/om](https://github.com/Sangkrit-org/om).
+
 ## लाइसेंस · License
 
 कोड **MIT** लाइसेंस में है (`LICENSE`)। पुस्तक का पाठ इस रिपॉज़िटरी में नहीं है और उसके सर्वाधिकार सुरक्षित हैं।
