@@ -45,11 +45,11 @@ print("जाँच :", jaancho(sandesh, s, rashmi_pub))
 badla = "रश्मि ने अम्मा को 400 दिये"
 print("बदला सन्देश :", jaancho(badla, s, rashmi_pub))
 
-# 2. रोहण अपनी कुञ्जी से रश्मि के नाम का सन्देश बनाये
-rohan_pub, rohan_priv = kunji_yugal(15485863, 32452843)
-nakli = "रश्मि ने रोहण को 500 दिये"
-s_nakli = hastakshar(nakli, rohan_priv)
-print("रोहण की कुञ्जी से, रश्मि के नाम पर :", jaancho(nakli, s_nakli, rashmi_pub))
+# 2. अग्नि अपनी कुञ्जी से रश्मि के नाम का सन्देश बनाये
+agni_pub, agni_priv = kunji_yugal(15485863, 32452843)
+nakli = "रश्मि ने अग्नि को 500 दिये"
+s_nakli = hastakshar(nakli, agni_priv)
+print("अग्नि की कुञ्जी से, रश्मि के नाम पर :", jaancho(nakli, s_nakli, rashmi_pub))
 
 # 3. हस्ताक्षर में एक अङ्क बदल दो
 print("बदला हस्ताक्षर :", jaancho(sandesh, s + 1, rashmi_pub))
@@ -59,8 +59,8 @@ print("बदला हस्ताक्षर :", jaancho(sandesh, s + 1, rash
 
 import json
 
-khate = {"रश्मि": rashmi_pub, "रोहण": rohan_pub}
-shesh = {rashmi_pub: 500, rohan_pub: 300}
+khate = {"रश्मि": rashmi_pub, "अग्नि": agni_pub}
+shesh = {rashmi_pub: 500, agni_pub: 300}
 
 def lenden_banao(kaun_pub, kise_pub, rashi, niji):
     vivaran = json.dumps([kaun_pub, kise_pub, rashi])
@@ -77,12 +77,12 @@ def lenden_lagao(ld):
     shesh[kise] = shesh.get(kise, 0) + rashi
     return "स्वीकृत"
 
-# रश्मि सच में रोहण को 100 भेजे
-ld1 = lenden_banao(rashmi_pub, rohan_pub, 100, rashmi_priv)
+# रश्मि सच में अग्नि को 100 भेजे
+ld1 = lenden_banao(rashmi_pub, agni_pub, 100, rashmi_priv)
 print(lenden_lagao(ld1))
 
-# रोहण, रश्मि के खाते से अपने नाम 300 लिखने की कोशिश करे
-ld2 = lenden_banao(rashmi_pub, rohan_pub, 300, rohan_priv)
+# अग्नि, रश्मि के खाते से अपने नाम 300 लिखने की कोशिश करे
+ld2 = lenden_banao(rashmi_pub, agni_pub, 300, agni_priv)
 print(lenden_lagao(ld2))
 
-print("रश्मि :", shesh[rashmi_pub], " रोहण :", shesh[rohan_pub])
+print("रश्मि :", shesh[rashmi_pub], " अग्नि :", shesh[agni_pub])

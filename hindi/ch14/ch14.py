@@ -27,7 +27,7 @@ def block_hash(block):
     saar = {k: v for k, v in block.items() if k != "hash"}
     return sha(json.dumps(saar, sort_keys=True, ensure_ascii=False))
 
-utpatti = block_banao(0, "0" * 64, ["आरम्भ : रश्मि को 500", "आरम्भ : रोहण को 300"])
+utpatti = block_banao(0, "0" * 64, ["आरम्भ : रश्मि को 500", "आरम्भ : अग्नि को 300"])
 print("ब्लॉक 0 का हैश :", utpatti["hash"][:20], "...")
 
 
@@ -41,8 +41,8 @@ def jodo(lenden):
     shrinkhala.append(naya)
 
 jodo(["रश्मि से अम्मा को 40"])
-jodo(["रोहण से रश्मि को 100", "अम्मा से रोहण को 15"])
-jodo(["रश्मि से रोहण को 60"])
+jodo(["अग्नि से रश्मि को 100", "अम्मा से अग्नि को 15"])
+jodo(["रश्मि से अग्नि को 60"])
 
 for b in shrinkhala:
     print(b["kram"], "पिछला :", b["pichla_hash"][:8], " अपना :", b["hash"][:8])

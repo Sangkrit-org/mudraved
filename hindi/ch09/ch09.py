@@ -39,7 +39,7 @@ if chakravriddhi(10000, 0.07, 10) > 19000:
 
 # ---------- 9.3 पहला बहीखाता ----------
 
-bahi = {"रश्मि": 500, "रोहण": 300, "अम्मा": 0}
+bahi = {"रश्मि": 500, "अग्नि": 300, "अम्मा": 0}
 
 def bhejo(bahi, kaun, kise, rashi):
     """kaun से kise को rashi भेजो, यदि नियम अनुमति दें"""
@@ -52,8 +52,8 @@ def bhejo(bahi, kaun, kise, rashi):
     return "स्वीकृत"
 
 print(bhejo(bahi, "रश्मि", "अम्मा", 40))
-print(bhejo(bahi, "रोहण", "रश्मि", 1000))
-print(bhejo(bahi, "रोहण", "रश्मि", -50))
+print(bhejo(bahi, "अग्नि", "रश्मि", 1000))
+print(bhejo(bahi, "अग्नि", "रश्मि", -50))
 print(bahi)
 
 
@@ -61,10 +61,10 @@ print(bahi)
 
 patrika = [
     ("आरम्भ", "रश्मि", 500),
-    ("आरम्भ", "रोहण", 300),
+    ("आरम्भ", "अग्नि", 300),
     ("रश्मि", "अम्मा", 40),
-    ("रोहण", "रश्मि", 100),
-    ("अम्मा", "रोहण", 15),
+    ("अग्नि", "रश्मि", 100),
+    ("अम्मा", "अग्नि", 15),
 ]
 
 def shesh_nikalo(patrika):
@@ -95,7 +95,7 @@ def jaancho(patrika):
 print(jaancho(patrika))
 
 # कोई चुपके से एक पङ्क्ति जोड़ दे : अम्मा ने 1000 दिये!
-nakli = patrika + [("अम्मा", "रोहण", 1000)]
+nakli = patrika + [("अम्मा", "अग्नि", 1000)]
 print(jaancho(nakli))
 
 
