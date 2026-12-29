@@ -145,8 +145,8 @@ def shesh(node, pub):
 
 rashmi = kunji_yugal(104729, 1299709)
 amma = kunji_yugal(15485863, 32452843)
-rohan = kunji_yugal(179424673, 373587883)
-A, B, C = Node("रश्मि का नोड"), Node("रोहण का नोड"), Node("अम्मा का नोड")
+agni = kunji_yugal(179424673, 373587883)
+A, B, C = Node("रश्मि का नोड"), Node("अग्नि का नोड"), Node("अम्मा का नोड")
 print("तीन नोड तैयार :", A.naam, "|", B.naam, "|", C.naam)
 
 b0 = A.khanan(rashmi[0])
@@ -158,10 +158,10 @@ t0 = txid(b0["lenden"][0])
 tx = tx_banao([(t0, 0)], [[2000, list(amma[0])], [2900, list(rashmi[0])]], [rashmi[1]])
 for n in (A, B, C):
     print(n.naam, ":", n.lenden_lo(tx))
-B.khanan(rohan[0])
+B.khanan(agni[0])
 for n in (A, C):
     print(n.naam, ":", n.shrinkhala_lo(B.shrinkhala))
-for naam, k in [("रश्मि", rashmi), ("अम्मा", amma), ("रोहण", rohan)]:
+for naam, k in [("रश्मि", rashmi), ("अम्मा", amma), ("अग्नि", agni)]:
     print(naam, ":", shesh(C, k[0]))
 
 

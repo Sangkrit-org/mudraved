@@ -61,9 +61,9 @@ def naya_block(lenden, khanik):
     shrinkhala.append(b)
     return prayas
 
-print(naya_block([], "रोहण"))
-print(naya_block(["रोहण से रश्मि को 1000 सातोशी"], "रश्मि"))
-print(naya_block(["रश्मि से अम्मा को 400 सातोशी"], "रोहण"))
+print(naya_block([], "अग्नि"))
+print(naya_block(["अग्नि से रश्मि को 1000 सातोशी"], "रश्मि"))
+print(naya_block(["रश्मि से अम्मा को 400 सातोशी"], "अग्नि"))
 
 def jaancho(sh):
     for i, b in enumerate(sh):

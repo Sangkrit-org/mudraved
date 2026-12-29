@@ -26,7 +26,7 @@ def jaancho_hs(sandesh, s, pub):
 
 rashmi = kunji_yugal(104729, 1299709)
 amma = kunji_yugal(15485863, 32452843)
-rohan = kunji_yugal(179424673, 373587883)
+agni = kunji_yugal(179424673, 373587883)
 print("तीन कुञ्जी-युगल तैयार")
 
 utxo = {}     # (txid, क्रमाङ्क) -> {"rashi": ..., "tala": सार्वजनिक कुञ्जी}
@@ -86,20 +86,20 @@ def shesh(pub):
 
 print("रश्मि :", shesh(rashmi[0]), " अम्मा :", shesh(amma[0]))
 
-# 1. रश्मि वही पुराना नोट दोबारा रोहण को दे (दोहरा खर्च)
-tx2 = tx_banao([(t0, 0)], [[50000, list(rohan[0])]], [rashmi[1]])
+# 1. रश्मि वही पुराना नोट दोबारा अग्नि को दे (दोहरा खर्च)
+tx2 = tx_banao([(t0, 0)], [[50000, list(agni[0])]], [rashmi[1]])
 print("दोहरा खर्च :", tx_lagao(tx2))
 
-# 2. रोहण, अम्मा का नोट अपनी कुञ्जी से खर्च करे
+# 2. अग्नि, अम्मा का नोट अपनी कुञ्जी से खर्च करे
 t1 = txid(tx1)
-tx3 = tx_banao([(t1, 0)], [[12000, list(rohan[0])]], [rohan[1]])
+tx3 = tx_banao([(t1, 0)], [[12000, list(agni[0])]], [agni[1]])
 print("चोरी :", tx_lagao(tx3))
 
 # 3. अम्मा 12,000 के नोट से 15,000 भेजे
-tx4 = tx_banao([(t1, 0)], [[15000, list(rohan[0])]], [amma[1]])
+tx4 = tx_banao([(t1, 0)], [[15000, list(agni[0])]], [amma[1]])
 print("अधिक खर्च :", tx_lagao(tx4))
 
-# और एक सच्चा लेन-देन : अम्मा रोहण को 5,000, छुट्टा 6,800, शुल्क 200
-tx5 = tx_banao([(t1, 0)], [[5000, list(rohan[0])], [6800, list(amma[0])]], [amma[1]])
+# और एक सच्चा लेन-देन : अम्मा अग्नि को 5,000, छुट्टा 6,800, शुल्क 200
+tx5 = tx_banao([(t1, 0)], [[5000, list(agni[0])], [6800, list(amma[0])]], [amma[1]])
 print("सच्चा :", tx_lagao(tx5))
 print("UTXO की सङ्ख्या :", len(utxo))

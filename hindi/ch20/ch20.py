@@ -73,9 +73,9 @@ class Token:
         self.bahi[kaun] = self.shesh(kaun) + rashi
         return True
 
-t = Token("कौड़ी-टोकन", 1000, "रोहण")
-t.bhejo("रोहण", "रश्मि", 300)
-print("रश्मि :", t.shesh("रश्मि"), " रोहण :", t.shesh("रोहण"))
+t = Token("कौड़ी-टोकन", 1000, "अग्नि")
+t.bhejo("अग्नि", "रश्मि", 300)
+print("रश्मि :", t.shesh("रश्मि"), " अग्नि :", t.shesh("अग्नि"))
 print("रश्मि नये बनाये?", t.aur_banao("रश्मि", 10**6))
-print("रोहण नये बनाये?", t.aur_banao("रोहण", 10**6))
+print("अग्नि नये बनाये?", t.aur_banao("अग्नि", 10**6))
 print("कुल टोकन :", sum(t.bahi.values()))
